@@ -1,2 +1,85 @@
-# Roman_Names
-A searchable list of about 398,000 people from the Roman world and its neighbours, from Rome's legendary kings to the age of Justinian. Drawn from over 180 ancient texts and two Latin inscription databases, it includes emperors, senators, soldiers, freedmen, slaves, priests, foreign kings and ordinary people known only from a tombstone.
+# People of the Roman World
+
+A searchable list of about **397,000 real people from the Roman world** and its neighbours. It runs from the legendary kings of Rome, through the Republic and the Empire, to the end of the Western Empire and the age of Justinian.
+
+The list includes emperors, senators and generals, and also soldiers, freedmen and freedwomen, slaves, town councillors, priests, bishops and foreign kings. Many are ordinary people whose names survive only on a tombstone, an altar, a writing tablet or a maker's stamp.
+
+The project is by Mark Vickery. It began as his own list of 95 people from Roman Britain and grew to cover the whole Roman world.
+
+**Search it:** [winchesterrtt-sudo.github.io/Roman_Names](https://winchesterrtt-sudo.github.io/Roman_Names/)
+
+## Where the people come from
+
+| Source | People (approx.) |
+|---|---|
+| Ancient literature: histories, biographies, letters, speeches, poetry, law codes, church histories and Greek writers. Over 180 texts, including Caesar, Livy, Tacitus, Suetonius, Plutarch, Cassius Dio, Cicero, Pliny and Josephus | 36,000 |
+| [Epigraphic Database Heidelberg](https://edh.ub.uni-heidelberg.de/) (EDH) | 74,000 |
+| [Epigraphik-Datenbank Clauss-Slaby](http://www.manfredclauss.de/) (EDCS), via the LIST dataset | 287,000 |
+| Vindolanda writing tablets and the Bath curse tablets | 207 |
+| Mark Vickery's original Roman Britain list | 93 |
+
+## What each entry shows
+
+- **Name** in Roman form where it applies:
+  - *praenomen*: first name, e.g. Marcus;
+  - *nomen*: family name, e.g. Julius;
+  - *cognomen*: personal name, e.g. Facilis.
+  
+  Single-name people, such as Britons, slaves and many women, have the cognomen only.
+- **People or origin** (Roman, Briton, Batavian, Greek and so on) and **gender**.
+- **Father, mother, place of origin** and other family links, where known.
+- **Rank or office**, e.g. Centurion, Prefect, Decurion, Consul, Bishop or King.
+- **Social status**: Imperial Family, Royalty, Patrician, Senator, Equites, Local Elite (Decurion), Plebeian (citizen), Freedman, Freedwoman, Slave or Peregrine (free non-citizen).
+- **Approximate dates**, with a note on how each date was found.
+- A short **description**, **references** to the exact passage or inscription, and **links** to the online record.
+- **Every spelling** of the name found in the sources, so a search for *Julius* also finds *Iulius*.
+
+## How it was made, and its limits
+
+Most of the list was compiled by computer from digital editions of the sources. When the same person appears in more than one source, the entries were merged where the match is clear. Examples are a Britain-list entry and its inscription, or one inscription recorded in both databases. The merged entry keeps every detail from each source.
+
+Names that are simply the same are not merged, because many different people shared a name. A name repeated on one inscription is usually two people, such as a father and son, so it stays as two entries.
+
+Names read automatically from inscriptions, single names and estimated dates are less certain, and some entries will contain errors. **Treat the list as a finding aid** and check the original source before relying on an entry.
+
+---
+
+## About this website
+
+A static website: it needs no server and runs on GitHub Pages. The browser downloads only the small parts of the database that each search needs.
+
+### Files
+- `index.html`: the search page
+- `app.js`, `sqlite.worker.js`, `sql-wasm.wasm`: the search engine (SQLite in the browser, via sql.js-httpvfs)
+- `db/`: the database, split into 10 MB pieces (`db.sqlite3.000` ...) plus `config.json`
+- `sources.json`: web addresses of the source texts
+- `.nojekyll`: tells GitHub Pages to serve the files as they are
+
+### Publish on GitHub Pages
+1. Create a public repository. This one is [winchesterrtt-sudo/Roman_Names](https://github.com/winchesterrtt-sudo/Roman_Names).
+2. Upload everything in this folder to the repository's top level, keeping the `db` folder as a folder.
+   On github.com: **Add file > Upload files**, drag the files and the `db` folder in, then **Commit changes**.
+   (GitHub's web upload accepts files up to 25 MB; every file here is 10 MB or smaller.)
+3. In the repository go to **Settings > Pages**, set **Source** to *Deploy from a branch*, choose branch `main` and folder `/ (root)`, and save.
+4. After a minute or two the site is live at `https://winchesterrtt-sudo.github.io/Roman_Names/`.
+
+### Show it on Squarespace
+Add a **Code** block (HTML mode) to a page and paste:
+
+    <iframe src="https://winchesterrtt-sudo.github.io/Roman_Names/" width="100%" height="1000" style="border:0" loading="lazy"></iframe>
+
+### Linking to a search
+Searches are kept in the address bar, e.g.
+`https://winchesterrtt-sudo.github.io/Roman_Names/?q=boudicca` or `?status=Royalty&from=50%20BC`.
+
+## Licence
+Copyright (c) 2026 Mark Vickery. The data is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); see `LICENSE`.
+Names were extracted, merged, dated and annotated from the sources below, so the data has been changed from the originals.
+
+## Credits
+- **Inscription data:**
+  - Epigraphic Database Heidelberg (CC BY-SA 4.0).
+  - The LIST dataset of the Epigraphik-Datenbank Clauss-Slaby, by Kase, Hermankova and Sobotkova (CC BY 4.0).
+- **Vindolanda and Bath tablets:** [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/).
+- **Texts:** Perseus Digital Library, The Latin Library (CLTK mirror), Tesserae and First1KGreek.
+- **Search engine:** sql.js-httpvfs (Apache-2.0) and sql.js (MIT).

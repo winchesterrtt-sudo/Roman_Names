@@ -1,0 +1,108 @@
+PEOPLE OF THE ROMAN WORLD
+The Roman Names project by Mark Vickery
+=======================================
+
+What the project is
+-------------------
+People of the Roman World is a searchable list of about 397,000 real people
+from the Roman world and its neighbours. It runs from the legendary kings of
+Rome, through the Republic and the Empire, to the end of the Western Empire
+and the age of Justinian.
+
+The list includes emperors, senators and generals, and also soldiers,
+freedmen and freedwomen, slaves, town councillors, priests, bishops and
+foreign kings. Many are ordinary people whose names survive only on a
+tombstone, an altar, a writing tablet or a maker's stamp.
+
+How it started
+--------------
+The project began as Mark Vickery's own list of 95 people from Roman Britain.
+They are soldiers, governors, officials, Britons, freedmen and women, taken
+from inscriptions, tombstones, the Vindolanda tablets, curse tablets and
+ancient writers. Each name was split into its Roman parts and given an
+origin, a gender and notes on who the person was.
+
+The list then grew to cover the whole Roman world, using digital editions of
+ancient texts and two large databases of Latin inscriptions.
+
+Where the people come from
+--------------------------
+- Ancient literature, about 36,000 people: histories, biographies, letters,
+  speeches, poetry, law codes, church histories and Greek writers of the
+  Roman period. The more than 180 texts include Caesar, Livy, Tacitus,
+  Suetonius, Plutarch, Cassius Dio, Cicero, Pliny and Josephus.
+- The Epigraphic Database Heidelberg (EDH), about 74,000 people.
+- The Epigraphik-Datenbank Clauss-Slaby (EDCS), about 287,000 people.
+- The Vindolanda writing tablets (162 people) and the curse tablets from
+  the sacred spring at Bath (45 people).
+- Mark's original Roman Britain list (93 people, after two duplicates were
+  merged).
+
+What each entry shows
+---------------------
+- The name in Roman form where it applies: praenomen (first name, e.g.
+  Marcus), nomen (family name, e.g. Julius) and cognomen (personal name,
+  e.g. Facilis). Single-name people, such as Britons, slaves and many
+  women, have the cognomen only.
+- People or origin (e.g. Roman, Briton, Batavian, Greek), and gender.
+- Father, mother, place of origin and other family links, where known.
+- Rank or office, e.g. Centurion, Prefect, Decurion, Consul, Bishop, King.
+- Social status: Imperial Family, Royalty, Patrician, Senator, Equites,
+  Local Elite (Decurion), Plebeian (citizen), Freedman, Freedwoman, Slave
+  or Peregrine (free non-citizen).
+- Approximate dates of life, with a note saying how each date was found
+  (stated in the source, or estimated).
+- A short description, references to the exact passage or inscription, and
+  links to the online text or inscription record.
+- Every spelling of the name found in the sources, so a search for Julius
+  also finds Iulius.
+
+How it was made, and its limits
+-------------------------------
+Most of the list was compiled by computer from digital editions of the
+sources. When the same person appeared in more than one source, the entries
+were merged where the match was clear. Examples are a Britain-list entry
+and its inscription, or the same inscription recorded in both databases.
+The merged entry keeps all the details from each source.
+
+Names that appear only once are not merged, because many different people
+shared the same name. A name repeated on one inscription is usually two
+people, such as a father and son, and is also left as two entries.
+
+Names read automatically from inscriptions, single names and estimated
+dates are less certain, and some entries will contain errors. Treat the list
+as a finding aid, and check the original source before relying on an entry.
+
+What is in this folder
+----------------------
+- readme.txt
+    This file.
+- roman-names\
+    The search website. It runs in the browser with no server needed, and
+    can be published on GitHub Pages. Its README.md explains how to publish
+    it and how to show it on a Squarespace page.
+- roman-names\db\
+    The database of people, split into pieces of up to 10 MB.
+- Roman_Source_list_squarespace.html
+    The list of sources used, laid out for a Squarespace page.
+
+Licence and credits
+-------------------
+Copyright (c) 2026 Mark Vickery. The list is licensed under the Creative
+Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+See roman-names\LICENSE for the full terms.
+
+Inscription data:
+- Epigraphic Database Heidelberg (CC BY-SA 4.0).
+- The LIST dataset of the Epigraphik-Datenbank Clauss-Slaby, by Kase,
+  Hermankova and Sobotkova (CC BY 4.0).
+
+Vindolanda and Bath tablets: Roman Inscriptions of Britain
+(romaninscriptionsofbritain.org).
+
+Texts: Perseus Digital Library, The Latin Library (via the CLTK mirror),
+Tesserae and First1KGreek.
+
+The names were extracted, merged, dated and annotated from these sources,
+so the data has been changed from the originals.
