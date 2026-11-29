@@ -4,8 +4,8 @@ The Roman Names project by Mark Vickery
 
 What the project is
 -------------------
-People of the Roman World is a searchable list of about 397,000 real people
-from the Roman world and its neighbours. It runs from the legendary kings of
+People of the Roman World is a searchable list of over 300,000 records of
+real people from the Roman world and its neighbours. It runs from the legendary kings of
 Rome, through the Republic and the Empire, to the end of the Western Empire
 and the age of Justinian.
 
@@ -27,12 +27,12 @@ ancient texts and two large databases of Latin inscriptions.
 
 Where the people come from
 --------------------------
-- Ancient literature, about 36,000 people: histories, biographies, letters,
+- Ancient literature, about 34,000 people: histories, biographies, letters,
   speeches, poetry, law codes, church histories and Greek writers of the
   Roman period. The more than 180 texts include Caesar, Livy, Tacitus,
   Suetonius, Plutarch, Cassius Dio, Cicero, Pliny and Josephus.
-- The Epigraphic Database Heidelberg (EDH), about 74,000 people.
-- The Epigraphik-Datenbank Clauss-Slaby (EDCS), about 287,000 people.
+- The Epigraphic Database Heidelberg (EDH), about 66,000 people.
+- The Epigraphik-Datenbank Clauss-Slaby (EDCS), about 227,000 people.
 - The Vindolanda writing tablets (162 people) and the curse tablets from
   the sacred spring at Bath (45 people).
 

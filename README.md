@@ -1,6 +1,6 @@
 # People of the Roman World
 
-A searchable list of about **397,000 real people from the Roman world** and its neighbours. It runs from the legendary kings of Rome, through the Republic and the Empire, to the end of the Western Empire and the age of Justinian.
+A searchable list of **over 300,000 records of real people from the Roman world** and its neighbours. It runs from the legendary kings of Rome, through the Republic and the Empire, to the end of the Western Empire and the age of Justinian.
 
 The list includes emperors, senators and generals, and also soldiers, freedmen and freedwomen, slaves, town councillors, priests, bishops and foreign kings. Many are ordinary people whose names survive only on a tombstone, an altar, a writing tablet or a maker's stamp.
 
@@ -12,9 +12,9 @@ The project is by Mark Vickery. It began as his own list of 95 people from Roman
 
 | Source | People (approx.) |
 |---|---|
-| Ancient literature: histories, biographies, letters, speeches, poetry, law codes, church histories and Greek writers. Over 180 texts, including Caesar, Livy, Tacitus, Suetonius, Plutarch, Cassius Dio, Cicero, Pliny and Josephus | 36,000 |
-| [Epigraphic Database Heidelberg](https://edh.ub.uni-heidelberg.de/) (EDH) | 74,000 |
-| [Epigraphik-Datenbank Clauss-Slaby](http://www.manfredclauss.de/) (EDCS), via the LIST dataset | 287,000 |
+| Ancient literature: histories, biographies, letters, speeches, poetry, law codes, church histories and Greek writers. Over 180 texts, including Caesar, Livy, Tacitus, Suetonius, Plutarch, Cassius Dio, Cicero, Pliny and Josephus | 34,000 |
+| [Epigraphic Database Heidelberg](https://edh.ub.uni-heidelberg.de/) (EDH) | 66,000 |
+| [Epigraphik-Datenbank Clauss-Slaby](http://www.manfredclauss.de/) (EDCS), via the LIST dataset | 227,000 |
 | Vindolanda writing tablets and the Bath curse tablets | 207 |
 
 ## What each entry shows
