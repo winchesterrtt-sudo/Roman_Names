@@ -75,14 +75,22 @@ as a finding aid, and check the original source before relying on an entry.
 
 What is in this folder
 ----------------------
+This folder is laid out exactly as the GitHub repository
+(github.com/winchesterrtt-sudo/Roman_Names), and the search website is
+published from it at https://winchesterrtt-sudo.github.io/Roman_Names/
+
 - readme.txt
     This file.
-- roman-names\
-    The search website. It runs in the browser with no server needed, and
-    can be published on GitHub Pages. Its README.md explains how to publish
-    it and how to show it on a Squarespace page.
-- roman-names\db\
+- README.md
+    The same description for GitHub. It also explains how to publish the
+    site and how to show it on a Squarespace page.
+- index.html, app.js, sqlite.worker.js, sql-wasm.wasm, sources.json,
+  .nojekyll
+    The search website. It runs in the browser with no server needed.
+- db\
     The database of people, split into pieces of up to 10 MB.
+- LICENSE
+    The licence and credits.
 - Roman_Source_list_squarespace.html
     The list of sources used, laid out for a Squarespace page.
 
@@ -91,15 +99,20 @@ Licence and credits
 Copyright (c) 2026 Mark Vickery. The list is licensed under the Creative
 Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0):
 https://creativecommons.org/licenses/by-sa/4.0/
-See roman-names\LICENSE for the full terms.
+See LICENSE for the full terms.
 
 Inscription data:
 - Epigraphic Database Heidelberg (CC BY-SA 4.0).
 - The LIST dataset of the Epigraphik-Datenbank Clauss-Slaby, by Kase,
   Hermankova and Sobotkova (CC BY 4.0).
 
-Vindolanda and Bath tablets: Roman Inscriptions of Britain
-(romaninscriptionsofbritain.org).
+Vindolanda and Bath tablets: Roman Inscriptions of Britain (RIB Online,
+romaninscriptionsofbritain.org, CC BY 4.0).
+- Vindolanda: Tabulae Vindolandenses II-IV, ed. A.K. Bowman, J.D. Thomas
+  and R.S.O. Tomlin. The print-edition material is copyright the Trustees
+  of the British Museum.
+- Bath: Tabellae Sulis, ed. R.S.O. Tomlin, in B.W. Cunliffe (ed.), The
+  Temple of Sulis Minerva at Bath II (1988).
 
 Texts: Perseus Digital Library, The Latin Library (via the CLTK mirror),
 Tesserae and First1KGreek.
