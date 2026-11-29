@@ -22,14 +22,28 @@ SOURCES AND THEIR LICENCES
   Mediterranean project, https://doi.org/10.5281/zenodo.10473706
   Licence: CC BY 4.0. Includes data from the Epigraphik-Datenbank
   Clauss-Slaby (EDCS), http://www.manfredclauss.de/
+- Roman Inscriptions of Britain (RIB Online),
+  https://romaninscriptionsofbritain.org/ , created by Scott Vanderbilt
+  with Alex Mullen and others, funded by LatinNow (ERC).
+  Licence: CC BY 4.0 for the RIB texts and TEI XML. No photographs or
+  images were used. The list uses two parts of RIB Online:
+  - Vindolanda writing tablets, from Tabulae Vindolandenses II and III,
+    ed. A.K. Bowman and J.D. Thomas (1994, 2003), and IV, ed. A.K. Bowman,
+    J.D. Thomas and R.S.O. Tomlin (2010-11). The print-edition material
+    is copyright the Trustees of the British Museum. The EpiDoc encoding
+    is based on work by Henriette Roued for Vindolanda Tablets Online.
+  - Bath curse tablets, from Tabellae Sulis, ed. R.S.O. Tomlin, in
+    B.W. Cunliffe (ed.), The Temple of Sulis Minerva at Bath, II (1988).
 - Perseus Digital Library, Tufts University, https://www.perseus.tufts.edu/
-  (canonical-latinLit and canonical-greekLit). Licence: CC BY-SA 4.0.
+  (canonical-latinLit and canonical-greekLit, read through the Scaife
+  Viewer, https://scaife.perseus.org/). Licence: CC BY-SA 4.0.
 - First1KGreek, Open Greek and Latin project,
   https://opengreekandlatin.github.io/First1KGreek/
 - Tesserae Project, https://tesserae.caset.buffalo.edu/
 - The Latin Library, https://www.thelatinlibrary.com/ (public domain texts,
   via the Classical Language Toolkit mirror,
   https://github.com/cltk/latin_text_latin_library)
+- The original Roman Britain name list, compiled by Mark Vickery.
 
 THIRD-PARTY SOFTWARE (search page only)
 - sql.js-httpvfs, https://github.com/phiresky/sql.js-httpvfs - Apache 2.0

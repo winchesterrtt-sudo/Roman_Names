@@ -78,8 +78,15 @@ Names were extracted, merged, dated and annotated from the sources below, so the
 
 ## Credits
 - **Inscription data:**
-  - Epigraphic Database Heidelberg (CC BY-SA 4.0).
-  - The LIST dataset of the Epigraphik-Datenbank Clauss-Slaby, by Kase, Hermankova and Sobotkova (CC BY 4.0).
-- **Vindolanda and Bath tablets:** [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/).
-- **Texts:** Perseus Digital Library, The Latin Library (CLTK mirror), Tesserae and First1KGreek.
+  - [Epigraphic Database Heidelberg](https://edh.ub.uni-heidelberg.de/) (CC BY-SA 4.0).
+  - The [LIST dataset](https://doi.org/10.5281/zenodo.10473706) of the Epigraphik-Datenbank Clauss-Slaby, by Kase, Hermankova and Sobotkova (CC BY 4.0).
+- **Vindolanda and Bath tablets:** [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (RIB Online, by Scott Vanderbilt with Alex Mullen and others; CC BY 4.0).
+  - Vindolanda writing tablets: *Tabulae Vindolandenses* II–IV, ed. A.K. Bowman, J.D. Thomas and R.S.O. Tomlin. The print-edition material is © the Trustees of the British Museum.
+  - Bath curse tablets: *Tabellae Sulis*, ed. R.S.O. Tomlin, in B.W. Cunliffe (ed.), *The Temple of Sulis Minerva at Bath* II (1988).
+- **Texts:**
+  - [Perseus Digital Library](https://www.perseus.tufts.edu/), via the [Scaife Viewer](https://scaife.perseus.org/) (CC BY-SA 4.0).
+  - [The Latin Library](https://www.thelatinlibrary.com/), via the [CLTK mirror](https://github.com/cltk/latin_text_latin_library).
+  - [Tesserae](https://tesserae.caset.buffalo.edu/).
+  - [First1KGreek](https://opengreekandlatin.github.io/First1KGreek/).
+- **Original Roman Britain list:** compiled by Mark Vickery.
 - **Search engine:** sql.js-httpvfs (Apache-2.0) and sql.js (MIT).
