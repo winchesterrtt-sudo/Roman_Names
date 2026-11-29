@@ -35,8 +35,6 @@ Where the people come from
 - The Epigraphik-Datenbank Clauss-Slaby (EDCS), about 287,000 people.
 - The Vindolanda writing tablets (162 people) and the curse tablets from
   the sacred spring at Bath (45 people).
-- Mark's original Roman Britain list (93 people, after two duplicates were
-  merged).
 
 What each entry shows
 ---------------------

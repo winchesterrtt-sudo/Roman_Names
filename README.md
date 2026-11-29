@@ -16,7 +16,6 @@ The project is by Mark Vickery. It began as his own list of 95 people from Roman
 | [Epigraphic Database Heidelberg](https://edh.ub.uni-heidelberg.de/) (EDH) | 74,000 |
 | [Epigraphik-Datenbank Clauss-Slaby](http://www.manfredclauss.de/) (EDCS), via the LIST dataset | 287,000 |
 | Vindolanda writing tablets and the Bath curse tablets | 207 |
-| Mark Vickery's original Roman Britain list | 93 |
 
 ## What each entry shows
 
@@ -87,6 +86,4 @@ Names were extracted, merged, dated and annotated from the sources below, so the
   - [Perseus Digital Library](https://www.perseus.tufts.edu/), via the [Scaife Viewer](https://scaife.perseus.org/) (CC BY-SA 4.0).
   - [The Latin Library](https://www.thelatinlibrary.com/), via the [CLTK mirror](https://github.com/cltk/latin_text_latin_library).
   - [Tesserae](https://tesserae.caset.buffalo.edu/).
-  - [First1KGreek](https://opengreekandlatin.github.io/First1KGreek/).
-- **Original Roman Britain list:** compiled by Mark Vickery.
-- **Search engine:** sql.js-httpvfs (Apache-2.0) and sql.js (MIT).
+  - [First1KGreek](https://opengreekandlatin.github.io/First1KGreek/).- **Search engine:** sql.js-httpvfs (Apache-2.0) and sql.js (MIT).

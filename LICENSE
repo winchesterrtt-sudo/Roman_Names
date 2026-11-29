@@ -43,8 +43,6 @@ SOURCES AND THEIR LICENCES
 - The Latin Library, https://www.thelatinlibrary.com/ (public domain texts,
   via the Classical Language Toolkit mirror,
   https://github.com/cltk/latin_text_latin_library)
-- The original Roman Britain name list, compiled by Mark Vickery.
-
 THIRD-PARTY SOFTWARE (search page only)
 - sql.js-httpvfs, https://github.com/phiresky/sql.js-httpvfs - Apache 2.0
 - sql.js, https://github.com/sql-js/sql.js - MIT
