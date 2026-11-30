@@ -25,7 +25,7 @@ The project is by Mark Vickery. It began as his own list of 95 people from Roman
   - *cognomen*: personal name, e.g. Facilis.
   
   Single-name people, such as Britons, slaves and many women, have the cognomen only.
-- **People or origin** (Roman, Briton, Batavian, Greek and so on) and **gender**.
+- **Ethnicity** (Roman, Briton, Batavian, Greek and so on) and **gender**.
 - **Father, mother, place of origin** and other family links, where known.
 - **Rank or office**, e.g. Centurion, Prefect, Decurion, Consul, Bishop or King.
 - **Class**: Imperial Family, Royalty, Patrician, Senatorial, Equestrian, Local Elite (Decurion), Plebeian, Freedman, Freedwoman, Slave or Peregrine (free non-citizen).

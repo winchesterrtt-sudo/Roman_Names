@@ -20,7 +20,7 @@ The project began as Mark Vickery's own list of 95 people from Roman Britain.
 They are soldiers, governors, officials, Britons, freedmen and women, taken
 from inscriptions, tombstones, the Vindolanda tablets, curse tablets and
 ancient writers. Each name was split into its Roman parts and given an
-origin, a gender and notes on who the person was.
+ethnicity, a gender and notes on who the person was.
 
 The list then grew to cover the whole Roman world, using digital editions of
 ancient texts and two large databases of Latin inscriptions.
@@ -42,7 +42,7 @@ What each entry shows
   Marcus), nomen (family name, e.g. Julius) and cognomen (personal name,
   e.g. Facilis). Single-name people, such as Britons, slaves and many
   women, have the cognomen only.
-- People or origin (e.g. Roman, Briton, Batavian, Greek), and gender.
+- Ethnicity (e.g. Roman, Briton, Batavian, Greek), and gender.
 - Father, mother, place of origin and other family links, where known.
 - Rank or office, e.g. Centurion, Prefect, Decurion, Consul, Bishop, King.
 - Class: Imperial Family, Royalty, Patrician, Senatorial, Equestrian,
