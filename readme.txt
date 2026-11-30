@@ -45,8 +45,8 @@ What each entry shows
 - People or origin (e.g. Roman, Briton, Batavian, Greek), and gender.
 - Father, mother, place of origin and other family links, where known.
 - Rank or office, e.g. Centurion, Prefect, Decurion, Consul, Bishop, King.
-- Social status: Imperial Family, Royalty, Patrician, Senator, Equites,
-  Local Elite (Decurion), Plebeian (citizen), Freedman, Freedwoman, Slave
+- Class: Imperial Family, Royalty, Patrician, Senatorial, Equestrian,
+  Local Elite (Decurion), Plebeian, Freedman, Freedwoman, Slave
   or Peregrine (free non-citizen).
 - Approximate dates of life, with a note saying how each date was found
   (stated in the source, or estimated).

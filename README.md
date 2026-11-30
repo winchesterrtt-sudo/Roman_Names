@@ -28,7 +28,7 @@ The project is by Mark Vickery. It began as his own list of 95 people from Roman
 - **People or origin** (Roman, Briton, Batavian, Greek and so on) and **gender**.
 - **Father, mother, place of origin** and other family links, where known.
 - **Rank or office**, e.g. Centurion, Prefect, Decurion, Consul, Bishop or King.
-- **Social status**: Imperial Family, Royalty, Patrician, Senator, Equites, Local Elite (Decurion), Plebeian (citizen), Freedman, Freedwoman, Slave or Peregrine (free non-citizen).
+- **Class**: Imperial Family, Royalty, Patrician, Senatorial, Equestrian, Local Elite (Decurion), Plebeian, Freedman, Freedwoman, Slave or Peregrine (free non-citizen).
 - **Approximate dates**, with a note on how each date was found.
 - A short **description**, **references** to the exact passage or inscription, and **links** to the online record.
 - **Every spelling** of the name found in the sources, so a search for *Julius* also finds *Iulius*.
