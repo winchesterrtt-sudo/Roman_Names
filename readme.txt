@@ -35,6 +35,8 @@ Where the people come from
 - The Epigraphik-Datenbank Clauss-Slaby (EDCS), about 194,000 people.
 - The Vindolanda writing tablets (162 people) and the curse tablets from
   the sacred spring at Bath (45 people).
+- Roman Inscriptions of Britain (RIB I and III): references added to
+  about 1,800 people already in the list, plus 17 new people.
 
 What each entry shows
 ---------------------
@@ -104,8 +106,11 @@ Inscription data:
 - The LIST dataset of the Epigraphik-Datenbank Clauss-Slaby, by Kase,
   Hermankova and Sobotkova (CC BY 4.0).
 
-Vindolanda and Bath tablets: Roman Inscriptions of Britain (RIB Online,
-romaninscriptionsofbritain.org, CC BY 4.0).
+Inscriptions of Britain, and the Vindolanda and Bath tablets: Roman
+Inscriptions of Britain (RIB Online, romaninscriptionsofbritain.org,
+CC BY 4.0).
+- Inscriptions: The Roman Inscriptions of Britain I (R.G. Collingwood and
+  R.P. Wright) and III (R.S.O. Tomlin, R.P. Wright and M.W.C. Hassall).
 - Vindolanda: Tabulae Vindolandenses II-IV, ed. A.K. Bowman, J.D. Thomas
   and R.S.O. Tomlin. The print-edition material is copyright the Trustees
   of the British Museum.
