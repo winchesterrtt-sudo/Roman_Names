@@ -122,3 +122,7 @@ Tesserae and First1KGreek.
 
 The names were extracted, merged, dated and annotated from these sources,
 so the data has been changed from the originals.
+
+Dates in the details (added 02/12/2026): each person also shows, where
+known, the year of birth and death, the reign (BCE/CE), the years as consul
+and dictator, and when the record was last updated.

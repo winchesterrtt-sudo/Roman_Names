@@ -90,3 +90,7 @@ Names were extracted, merged, dated and annotated from the sources below, so the
   - [Tesserae](https://tesserae.caset.buffalo.edu/).
   - [First1KGreek](https://opengreekandlatin.github.io/First1KGreek/).
 - **Search engine:** sql.js-httpvfs (Apache-2.0) and sql.js (MIT).
+
+## Dates in the details (added 02/12/2026)
+
+Each person's details also show, where known: Born, Died (year), Reign (BCE/CE), the years as consul and as dictator, and the date and time the record was last updated.
