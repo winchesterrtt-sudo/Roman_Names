@@ -2,6 +2,14 @@ PEOPLE OF THE ROMAN WORLD
 The Roman Names project by Mark Vickery
 =======================================
 
+Live page: https://www.winchesterrtt.com/roman-names
+More Roman research tools:
+  Roman History Timeline: https://www.winchesterrtt.com/roman-history-timeline
+  Roman Military Units and Postings: https://www.winchesterrtt.com/roman-military-units
+  Roman Gods and Cults: https://www.winchesterrtt.com/roman-gods
+  Roman Offices, Ranks and Priesthoods: https://www.winchesterrtt.com/roman-offices
+Winchester Rogue Traders: https://www.winchesterrtt.com/
+
 What the project is
 -------------------
 People of the Roman World is a searchable list of over 280,000 records of
