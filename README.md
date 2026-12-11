@@ -18,6 +18,7 @@ The project is by Mark Vickery. It began as his own list of 95 people from Roman
 | [Epigraphic Database Heidelberg](https://edh.ub.uni-heidelberg.de/) (EDH) | 63,000 |
 | [Epigraphik-Datenbank Clauss-Slaby](http://www.manfredclauss.de/) (EDCS), via the LIST dataset | 194,000 |
 | Vindolanda writing tablets and the Bath curse tablets | 207 |
+| Milestones of Asia Minor: D. H. French, [*Roman Roads and Milestones of Asia Minor*](https://biaa.ac.uk/?p=1330) vol. 3 (governors and other officials named on the stones): 48 new people, and the office added to 23 already in the list | 48 new |
 | [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (RIB I and III): references added to about 1,800 people already in the list, plus 17 new people | 17 new |
 
 ## What each entry shows
@@ -82,6 +83,7 @@ Names were extracted, merged, dated and annotated from the sources below, so the
 - **Inscription data:**
   - [Epigraphic Database Heidelberg](https://edh.ub.uni-heidelberg.de/) (CC BY-SA 4.0).
   - The [LIST dataset](https://doi.org/10.5281/zenodo.10473706) of the Epigraphik-Datenbank Clauss-Slaby, by Kase, Hermankova and Sobotkova (CC BY 4.0).
+  - D. H. French, [*Roman Roads and Milestones of Asia Minor*](https://biaa.ac.uk/?p=1330), vol. 3: Milestones (British Institute at Ankara, Electronic Monograph, 2012-2016; © British Institute at Ankara). Only the names, offices and milestone numbers of the Roman officials in its indices were used; no texts are reproduced.
 - **Inscriptions of Britain, and the Vindolanda and Bath tablets:** [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (RIB Online, by Scott Vanderbilt with Alex Mullen and others; CC BY 4.0).
   - Inscriptions: *The Roman Inscriptions of Britain* I (R.G. Collingwood and R.P. Wright) and III (R.S.O. Tomlin, R.P. Wright and M.W.C. Hassall).
   - Vindolanda writing tablets: *Tabulae Vindolandenses* II–IV, ed. A.K. Bowman, J.D. Thomas and R.S.O. Tomlin. The print-edition material is © the Trustees of the British Museum.

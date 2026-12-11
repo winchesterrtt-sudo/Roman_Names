@@ -43,6 +43,9 @@ Where the people come from
 - The Epigraphik-Datenbank Clauss-Slaby (EDCS), about 194,000 people.
 - The Vindolanda writing tablets (162 people) and the curse tablets from
   the sacred spring at Bath (45 people).
+- The milestones of Asia Minor (D. H. French, Roman Roads and Milestones
+  of Asia Minor, vol. 3): 48 governors and other officials added, and
+  the office added to 23 people already in the list.
 - Roman Inscriptions of Britain (RIB I and III): references added to
   about 1,800 people already in the list, plus 17 new people.
 
@@ -113,6 +116,11 @@ Inscription data:
 - Epigraphic Database Heidelberg (CC BY-SA 4.0).
 - The LIST dataset of the Epigraphik-Datenbank Clauss-Slaby, by Kase,
   Hermankova and Sobotkova (CC BY 4.0).
+- D. H. French, Roman Roads and Milestones of Asia Minor, vol. 3:
+  Milestones (British Institute at Ankara, Electronic Monograph,
+  2012-2016; (c) British Institute at Ankara), https://biaa.ac.uk/?p=1330.
+  Only the names, offices and milestone numbers of the Roman officials in
+  its indices were used; no texts are reproduced.
 
 Inscriptions of Britain, and the Vindolanda and Bath tablets: Roman
 Inscriptions of Britain (RIB Online, romaninscriptionsofbritain.org,
