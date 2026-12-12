@@ -48,6 +48,11 @@ Where the people come from
   the office added to 23 people already in the list.
 - Roman Inscriptions of Britain (RIB I and III): references added to
   about 1,800 people already in the list, plus 17 new people.
+- Inscriptions of Rome and Italy (EDR, Epigraphic Database Roma): 1,062
+  people from inscriptions not in EDCS, and EDR links for about 85,000
+  people already in the list.
+- Greek inscriptions (GIST v1.1, from PHI Greek Inscriptions): about
+  4,700 Roman citizens named with all three names in Greek.
 
 What each entry shows
 ---------------------
@@ -116,6 +121,15 @@ Inscription data:
 - Epigraphic Database Heidelberg (CC BY-SA 4.0).
 - The LIST dataset of the Epigraphik-Datenbank Clauss-Slaby, by Kase,
   Hermankova and Sobotkova (CC BY 4.0).
+- EDR, Epigraphic Database Roma (Sapienza University of Rome and
+  partners), EpiDoc edition v12, https://zenodo.org/records/18468635,
+  CC BY 4.0. Only names, find-places, dates and record numbers were used.
+- GIST v1.1, Greek Inscriptions in Space and Time, by Kase, Hermankova
+  and Sobotkova (SDAM, Aarhus University; CC BY 4.0),
+  https://doi.org/10.5281/zenodo.10139110, built from PHI Greek
+  Inscriptions (Packard Humanities Institute, epigraphy.packhum.org) and
+  Trismegistos. Only names, find-places, dates and PHI numbers were
+  used; no inscription texts are reproduced.
 - D. H. French, Roman Roads and Milestones of Asia Minor, vol. 3:
   Milestones (British Institute at Ankara, Electronic Monograph,
   2012-2016; (c) British Institute at Ankara), https://biaa.ac.uk/?p=1330.

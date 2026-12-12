@@ -20,6 +20,8 @@ The project is by Mark Vickery. It began as his own list of 95 people from Roman
 | Vindolanda writing tablets and the Bath curse tablets | 207 |
 | Milestones of Asia Minor: D. H. French, [*Roman Roads and Milestones of Asia Minor*](https://biaa.ac.uk/?p=1330) vol. 3 (governors and other officials named on the stones): 48 new people, and the office added to 23 already in the list | 48 new |
 | [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (RIB I and III): references added to about 1,800 people already in the list, plus 17 new people | 17 new |
+| Inscriptions of Rome and Italy: [EDR, Epigraphic Database Roma](https://zenodo.org/records/18468635) (EpiDoc edition v12): people on inscriptions not in EDCS; EDR links added to about 85,000 people already listed | 1,062 |
+| Greek inscriptions: [GIST v1.1](https://doi.org/10.5281/zenodo.10139110) (from PHI Greek Inscriptions): Roman citizens named with all three names in Greek (names, find-places, dates and PHI numbers only) | 4,734 |
 
 ## What each entry shows
 
@@ -83,6 +85,8 @@ Names were extracted, merged, dated and annotated from the sources below, so the
 - **Inscription data:**
   - [Epigraphic Database Heidelberg](https://edh.ub.uni-heidelberg.de/) (CC BY-SA 4.0).
   - The [LIST dataset](https://doi.org/10.5281/zenodo.10473706) of the Epigraphik-Datenbank Clauss-Slaby, by Kase, Hermankova and Sobotkova (CC BY 4.0).
+  - [EDR, Epigraphic Database Roma](https://zenodo.org/records/18468635), EpiDoc edition v12 (Sapienza University of Rome and partners; CC BY 4.0). Only names, find-places, dates and EDR record numbers were used.
+  - [GIST v1.1](https://doi.org/10.5281/zenodo.10139110), Greek Inscriptions in Space and Time, by Kaše, Heřmánková and Sobotková (SDAM, Aarhus University; CC BY 4.0), built from [PHI Greek Inscriptions](https://epigraphy.packhum.org/) (Packard Humanities Institute) and Trismegistos. Only names, find-places, dates and PHI numbers were used; no inscription texts are reproduced.
   - D. H. French, [*Roman Roads and Milestones of Asia Minor*](https://biaa.ac.uk/?p=1330), vol. 3: Milestones (British Institute at Ankara, Electronic Monograph, 2012-2016; © British Institute at Ankara). Only the names, offices and milestone numbers of the Roman officials in its indices were used; no texts are reproduced.
 - **Inscriptions of Britain, and the Vindolanda and Bath tablets:** [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (RIB Online, by Scott Vanderbilt with Alex Mullen and others; CC BY 4.0).
   - Inscriptions: *The Roman Inscriptions of Britain* I (R.G. Collingwood and R.P. Wright) and III (R.S.O. Tomlin, R.P. Wright and M.W.C. Hassall).
