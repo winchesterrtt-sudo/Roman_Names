@@ -12,7 +12,7 @@ Winchester Rogue Traders: https://www.winchesterrtt.com/
 
 What the project is
 -------------------
-People of the Roman World is a searchable list of over 280,000 records of
+People of the Roman World is a searchable list of over 308,000 records of
 real people from the Roman world and its neighbours. It runs from the legendary kings of
 Rome, through the Republic and the Empire, to the end of the Western Empire
 and the age of Justinian.
@@ -35,12 +35,12 @@ ancient texts and two large databases of Latin inscriptions.
 
 Where the people come from
 --------------------------
-- Ancient literature, about 34,000 people: histories, biographies, letters,
+- Ancient literature, about 36,000 people: histories, biographies, letters,
   speeches, poetry, law codes, church histories and Greek writers of the
   Roman period. The more than 180 texts include Caesar, Livy, Tacitus,
   Suetonius, Plutarch, Cassius Dio, Cicero, Pliny and Josephus.
-- The Epigraphic Database Heidelberg (EDH), about 63,000 people.
-- The Epigraphik-Datenbank Clauss-Slaby (EDCS), about 194,000 people.
+- The Epigraphic Database Heidelberg (EDH), about 65,000 people.
+- The Epigraphik-Datenbank Clauss-Slaby (EDCS), about 196,000 people.
 - The Vindolanda writing tablets (162 people) and the curse tablets from
   the sacred spring at Bath (45 people).
 - The milestones of Asia Minor (D. H. French, Roman Roads and Milestones
@@ -51,6 +51,14 @@ Where the people come from
 - Inscriptions of Rome and Italy (EDR, Epigraphic Database Roma): 1,062
   people from inscriptions not in EDCS, and EDR links for about 85,000
   people already in the list.
+- Sicily (I.Sicily), about 2,200 people; the northern Black Sea (IOSPE),
+  about 670; Roman Tripolitania (IRT2021), about 415; Israel and
+  Palestine (IIP), about 390; and the Inscriptions of Aphrodisias.
+- DPRR, Digital Prosopography of the Roman Republic (CC BY-NC 4.0):
+  offices, dates and fathers added to people already in the list. These
+  facts may not be reused commercially.
+- Wikidata (CC0): parents, brothers, sisters, husbands and wives added to
+  about 370 famous people already in the list.
 - Greek inscriptions (GIST v1.1, from PHI Greek Inscriptions): about
   4,700 Roman citizens named with all three names in Greek.
 
@@ -75,7 +83,7 @@ What each entry shows
 
 How it was made, and its limits
 -------------------------------
-Most of the list was compiled by computer from digital editions of the
+Most of the list was compiled from digital editions of the
 sources. When the same person appeared in more than one source, the entries
 were merged where the match was clear. Examples are a Britain-list entry
 and its inscription, or the same inscription recorded in both databases.
@@ -85,7 +93,7 @@ Names that appear only once are not merged, because many different people
 shared the same name. A name repeated on one inscription is usually two
 people, such as a father and son, and is also left as two entries.
 
-Names read automatically from inscriptions, single names and estimated
+Names read from inscriptions, single names and estimated
 dates are less certain, and some entries will contain errors. Treat the list
 as a finding aid, and check the original source before relying on an entry.
 
@@ -100,6 +108,8 @@ published from it at https://winchesterrtt-sudo.github.io/Roman_Names/
 - README.md
     The same description for GitHub. It also explains how to publish the
     site and how to show it on a Squarespace page.
+- data\office_tags.json
+    The kinds of office offered by the four main filters.
 - index.html, app.js, sqlite.worker.js, sql-wasm.wasm, sources.json,
   .nojekyll
     The search website. It runs in the browser with no server needed.
@@ -135,6 +145,19 @@ Inscription data:
   2012-2016; (c) British Institute at Ankara), https://biaa.ac.uk/?p=1330.
   Only the names, offices and milestone numbers of the Roman officials in
   its indices were used; no texts are reproduced.
+
+- I.Sicily (Inscriptiones Siciliae), University of Oxford
+  (CC BY 4.0), https://sicily.classics.ox.ac.uk.
+- Inscriptions of Aphrodisias 2007 (IAph2007), by J. Reynolds, C. Roueche and G. Bodard
+  (CC BY 2.5), https://insaph.kcl.ac.uk/iaph2007.
+- IOSPE, Inscriptions of the Northern Black Sea, King's College London
+  (CC BY 2.0 UK), https://iospe.kcl.ac.uk.
+- Inscriptions of Roman Tripolitania 2021 (IRT2021), King's College London
+  (CC BY-NC-SA 4.0), https://irt2021.inslib.kcl.ac.uk.
+- Inscriptions of Israel/Palestine (IIP), Brown University
+  (CC BY-NC 4.0), https://library.brown.edu/iip.
+  Only names, offices, find-places, dates and record numbers were used
+  from these five.
 
 Inscriptions of Britain, and the Vindolanda and Bath tablets: Roman
 Inscriptions of Britain (RIB Online, romaninscriptionsofbritain.org,

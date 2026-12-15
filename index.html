@@ -12,6 +12,7 @@ h1{font-size:1.5em;margin:0 0 4px;color:var(--accent)}
 .intro{color:var(--muted);margin:0 0 14px}
 form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:10px}
 form .wide{grid-column:1/-1}
+form .main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:8px}
 label{font-size:.8em;color:var(--muted);display:block}
 input,select,button{width:100%;padding:8px 9px;font:inherit;border:1px solid #bbb;border-radius:4px;background:#fff}
 button{cursor:pointer;background:var(--accent);color:#fff;border-color:var(--accent)}
@@ -29,33 +30,58 @@ tr.hit:hover,tr.hit.open{background:#faf7f1}
 .yr{white-space:nowrap}
 .src{font-size:.85em;max-width:260px}
 tr.det td{background:#fcfbf8}
-tr.det p{margin:4px 0}
+tr.det p{margin:4px 0;overflow-wrap:anywhere}
+tr.det ul{margin:4px 0 4px 18px;padding:0}
+td.sen,th.sen{text-align:center}
+.fam{margin:2px 0 8px}.fam dl{display:grid;grid-template-columns:max-content 1fr;gap:2px 12px;margin:2px 0 0}.fam dt{color:var(--muted,#666)}.fam dd{margin:0}
+.job{background:var(--head);border-left:3px solid var(--accent);padding:4px 10px;margin:2px 0 8px}
+.only-phone{display:none}
+.how{background:var(--head);border:1px solid var(--line);border-radius:4px;padding:8px 14px;margin:0 0 14px;font-size:.92em}
+.how ol{margin:6px 0 0 18px;padding:0}
 .lnk a{color:var(--accent)}
 #more{margin:12px 0;width:auto;padding:8px 18px}
 footer{margin-top:24px;font-size:.8em;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
-@media (max-width:640px){.src,th.src{display:none}}
+@media (max-width:640px){.src,th.src,.cls{display:none}.only-phone{display:block}td,th{padding-left:4px;padding-right:4px}td.yr{white-space:normal}table{font-size:.88em}}
 </style>
 </head>
 <body>
 <h1>People of the Roman World</h1>
-<p class="intro">Over 280,000 records of people named in Greek and Latin literature, the law codes and Latin inscriptions. Search any spelling of a name (e.g. <i>Iulius</i> or <i>Julius</i>), or filter by office, class, source or date. Click a row for details and links to the source.</p>
+<p class="intro">Over 308,000 people named in Greek and Latin literature, the law codes and inscriptions, from the kings of Rome to the age of Justinian: emperors, senators and soldiers, and the freedmen, slaves and townspeople known only from a tombstone. Search any spelling of a name, or find everyone who held a kind of office in a period. Click a row for the details and links to the source.</p>
+<div class="how"><b>How to use this page</b><ol>
+<li>Type any part of a name in the first box. The spelling does not matter: &quot;julius&quot; also finds Iulius, and &quot;marcus tullius&quot; finds everyone with both names.</li>
+<li>Use the four main filters, working from left to right: Period, Office culture (such as Greek or Egyptian), Authority (civil, military or priesthood) and Subtype (the kind of job, such as Law and order). Each choice shortens the lists after it to what is still available. Someone who held several offices is found under each of them.</li>
+<li>Use &quot;Office / rank&quot; for one office, by its English or Latin name (for example &quot;centurion&quot;, &quot;vestal&quot; or &quot;quaestor&quot;).</li>
+<li>Use &quot;Relative&quot; to find people by a parent, child, brother, sister, husband or wife: &quot;livia&quot; finds her sons and husbands.</li>
+<li>Narrow the search by class, gender, ethnicity or source, or by the years someone was alive (for example after &quot;50 BC&quot; and before &quot;AD 200&quot;).</li>
+<li>Press Search. Pressing Search with every box empty lists everyone, the most senior first.</li>
+<li>The Seniority column gives the rank of the highest office a person held: 1 is the most senior, such as the emperor. People with no office recorded come last.</li>
+<li>Click a row to open the full entry. For anyone with an office it starts with the most senior job the person held: what the job was and what it is likely to have paid at that time. A priesthood or an honorary title is used only when the person has no other job. Under it is the family: father, mother, brothers and sisters, husband or wife and children, as far as they are recorded. Below are what is known about the person, every office, references and links. Click it again to close it.</li>
+<li>Press Clear to start again. The web address changes with each search, so you can copy it to share a search.</li>
+</ol></div>
 <form id="form">
   <div class="wide"><label for="q">Name (any part, e.g. "caesar", "marcus tullius", "boud")</label><input id="q" type="search" autocomplete="off"></div>
+  <div class="wide main">
+    <div><label for="period">Period</label><select id="period"><option value="">Any</option></select></div>
+    <div><label for="culture">Office culture</label><select id="culture"><option value="">Any</option></select></div>
+    <div><label for="auth">Authority</label><select id="auth"><option value="">Any</option></select></div>
+    <div><label for="subtype">Subtype</label><select id="subtype"><option value="">Any</option></select></div>
+  </div>
   <div><label for="office">Office / rank</label><input id="office" placeholder="e.g. centurion"></div>
   <div><label for="status">Class</label><select id="status"><option value="">Any</option><option>Imperial Family</option><option>Royalty</option><option>Patrician</option><option>Senatorial</option><option>Equestrian</option><option>Local Elite (Decurion)</option><option>Plebeian</option><option>Freedman</option><option>Freedwoman</option><option>Slave</option><option>Peregrine</option></select></div>
   <div><label for="gender">Gender</label><select id="gender"><option value="">Any</option><option>Male</option><option>Female</option></select></div>
   <div><label for="ethnicity">Ethnicity</label><input id="ethnicity" placeholder="e.g. Greek, Briton"></div>
+  <div><label for="kin">Relative</label><input id="kin" placeholder="e.g. Livia, Germanicus"></div>
   <div><label for="source">Source</label><input id="source" placeholder="e.g. Tacitus, inscriptions"></div>
   <div><label for="from">Alive after (year)</label><input id="from" placeholder="e.g. 50 BC"></div>
   <div><label for="to">Alive before (year)</label><input id="to" placeholder="e.g. AD 200"></div>
   <div class="btns"><button id="go" type="submit" disabled>Search</button><button id="clear" class="alt" type="button">Clear</button></div>
 </form>
 <div id="state">Loading...</div>
-<div class="wrap"><table><thead><tr><th>Name</th><th>Class</th><th>Rank / office</th><th>Dates</th><th class="src">Source</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="wrap"><table><thead><tr><th>Name</th><th class="cls">Class</th><th>Rank / office</th><th class="sen">Seniority</th><th>Dates</th><th class="src">Source</th></tr></thead><tbody id="rows"></tbody></table></div>
 <button id="more" class="alt" hidden>Show more</button>
 <footer>
-Compiled automatically from many sources; names extracted from inscriptions are machine-read and may contain errors. Dates are often estimates (see the note under each date).<br>
-Inscription data: Epigraphic Database Heidelberg (CC BY-SA 4.0); LIST dataset of the Epigraphik-Datenbank Clauss-Slaby, by Ka&scaron;e, He&rcaron;m&aacute;nkov&aacute; and Sobotkov&aacute; (CC BY 4.0). Inscriptions of Rome and Italy: <a href="https://zenodo.org/records/18468635" target="_blank" rel="noopener">EDR</a> (Epigraphic Database Roma, EpiDoc edition v12, CC BY 4.0). Greek inscriptions: <a href="https://doi.org/10.5281/zenodo.10139110" target="_blank" rel="noopener">GIST</a> dataset by Ka&scaron;e, He&rcaron;m&aacute;nkov&aacute; and Sobotkov&aacute; (CC BY 4.0), from <a href="https://epigraphy.packhum.org/" target="_blank" rel="noopener">PHI Greek Inscriptions</a> (Packard Humanities Institute) and Trismegistos; names, places, dates and PHI numbers only. Governors on the milestones of Asia Minor: D. H. French, <a href="https://biaa.ac.uk/?p=1330" target="_blank" rel="noopener">Roman Roads and Milestones of Asia Minor</a> vol. 3 (&copy; British Institute at Ankara; names, offices and milestone numbers only). Inscriptions of Britain (RIB I and III) and the Vindolanda and Bath tablets: <a href="https://romaninscriptionsofbritain.org/" target="_blank" rel="noopener">Roman Inscriptions of Britain</a> (CC BY 4.0). These come from Tabulae Vindolandenses, ed. Bowman, Thomas and Tomlin, and Tabellae Sulis, ed. Tomlin. Texts: Perseus Digital Library (CC BY-SA 4.0), The Latin Library (public domain, via the CLTK mirror), Tesserae, First1KGreek. Names were extracted, merged, dated and annotated from these sources; the data has been changed from the originals.<br>
+Compiled from ancient writers and modern reference works. Names taken from inscriptions may contain errors. Dates are often estimates (see the note under each date), and so are the periods built on them. The kind of office and its seniority come from the list <i>Roman Offices, Ranks and Priesthoods</i>; a trade such as potter or gladiator is listed under Games, guilds and trades. Likely pay is the figure for the job and the time, not for the person: it is marked attested (an ancient source gives it), worked out, modern estimate or legal maximum, and it is only as good as the dates of the person.<br>
+Inscription data: Epigraphic Database Heidelberg (CC BY-SA 4.0); LIST dataset of the Epigraphik-Datenbank Clauss-Slaby, by Ka&scaron;e, He&rcaron;m&aacute;nkov&aacute; and Sobotkov&aacute; (CC BY 4.0). Inscriptions of Rome and Italy: <a href="https://zenodo.org/records/18468635" target="_blank" rel="noopener">EDR</a> (Epigraphic Database Roma, EpiDoc edition v12, CC BY 4.0). Greek inscriptions: <a href="https://doi.org/10.5281/zenodo.10139110" target="_blank" rel="noopener">GIST</a> dataset by Ka&scaron;e, He&rcaron;m&aacute;nkov&aacute; and Sobotkov&aacute; (CC BY 4.0), from <a href="https://epigraphy.packhum.org/" target="_blank" rel="noopener">PHI Greek Inscriptions</a> (Packard Humanities Institute) and Trismegistos; names, places, dates and PHI numbers only. Offices of the Roman Republic: <a href="https://romanrepublic.ac.uk/" target="_blank" rel="noopener">DPRR</a>, Digital Prosopography of the Roman Republic, King&rsquo;s College London (CC BY-NC 4.0: these facts may not be reused commercially). Family links of famous people: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (CC0). Governors on the milestones of Asia Minor: D. H. French, <a href="https://biaa.ac.uk/?p=1330" target="_blank" rel="noopener">Roman Roads and Milestones of Asia Minor</a> vol. 3 (&copy; British Institute at Ankara; names, offices and milestone numbers only). Inscriptions of Britain (RIB I and III) and the Vindolanda and Bath tablets: <a href="https://romaninscriptionsofbritain.org/" target="_blank" rel="noopener">Roman Inscriptions of Britain</a> (CC BY 4.0). These come from Tabulae Vindolandenses, ed. Bowman, Thomas and Tomlin, and Tabellae Sulis, ed. Tomlin. Other inscriptions: <a href="https://sicily.classics.ox.ac.uk/" target="_blank" rel="noopener">I.Sicily</a> (CC BY 4.0), <a href="https://insaph.kcl.ac.uk/iaph2007/" target="_blank" rel="noopener">Inscriptions of Aphrodisias 2007</a> (CC BY 2.5), <a href="https://iospe.kcl.ac.uk/" target="_blank" rel="noopener">IOSPE</a>, Northern Black Sea (CC BY 2.0 UK), <a href="https://irt2021.inslib.kcl.ac.uk/" target="_blank" rel="noopener">Inscriptions of Roman Tripolitania 2021</a> (CC BY-NC-SA 4.0) and <a href="https://library.brown.edu/iip/" target="_blank" rel="noopener">Inscriptions of Israel/Palestine</a> (CC BY-NC 4.0). Texts: Perseus Digital Library (CC BY-SA 4.0), The Latin Library (public domain, via the CLTK mirror), Tesserae, First1KGreek. Names were extracted, merged, dated and annotated from these sources; the data has been changed from the originals.<br>
 &copy; 2026 Mark Vickery. This list is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Search engine: sql.js-httpvfs (Apache 2.0) and sql.js (MIT). See the LICENSE file for full details.
 </footer>
 <script src="app.js"></script>
