@@ -21,7 +21,7 @@ The project is by Mark Vickery. It began as his own list of 95 people from Roman
 | Milestones of Asia Minor: D. H. French, [*Roman Roads and Milestones of Asia Minor*](https://biaa.ac.uk/?p=1330) vol. 3 (governors and other officials named on the stones): 48 new people, and the office added to 23 already in the list | 48 new |
 | [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (RIB I and III): references added to about 1,800 people already in the list, plus 17 new people | 17 new |
 | Inscriptions of Rome and Italy: [EDR, Epigraphic Database Roma](https://zenodo.org/records/18468635) (EpiDoc edition v12): people on inscriptions not in EDCS; EDR links added to about 85,000 people already listed | 1,062 |
-| [DPRR](https://romanrepublic.ac.uk/), Digital Prosopography of the Roman Republic (CC BY-NC 4.0, no commercial reuse): offices, dates and fathers added to people already listed | 0 new |
+| [DPRR](https://romanrepublic.ac.uk/), Digital Prosopography of the Roman Republic (CC BY-NC 4.0, no commercial reuse): offices, dates and family links (parents, wives, husbands, children, brothers and sisters) added to people already listed | 0 new |
 | [Wikidata](https://www.wikidata.org/) (CC0): family links added to about 370 famous people already listed | 0 new |
 | Greek inscriptions: [GIST v1.1](https://doi.org/10.5281/zenodo.10139110) (from PHI Greek Inscriptions): Roman citizens named with all three names in Greek (names, find-places, dates and PHI numbers only) | 4,734 |
 

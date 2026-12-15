@@ -55,7 +55,8 @@ Where the people come from
   about 670; Roman Tripolitania (IRT2021), about 415; Israel and
   Palestine (IIP), about 390; and the Inscriptions of Aphrodisias.
 - DPRR, Digital Prosopography of the Roman Republic (CC BY-NC 4.0):
-  offices, dates and fathers added to people already in the list. These
+  offices, dates and family links (parents, wives, husbands, children,
+  brothers and sisters) added to people already in the list. These
   facts may not be reused commercially.
 - Wikidata (CC0): parents, brothers, sisters, husbands and wives added to
   about 370 famous people already in the list.
