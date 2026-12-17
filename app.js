@@ -5,7 +5,7 @@
   const PAGE = 100;
   const FIELDS = ['q', 'kin', 'office', 'status', 'gender', 'ethnicity', 'source', 'from', 'to', 'period', 'culture', 'auth', 'subtype'];
   const AUTHS = ['Civil', 'Military', 'Priesthood'];
-  const CULTURES = ['Roman', 'Greek', 'Egyptian', 'Byzantine', 'Macedonian and Hellenistic', 'Jewish', 'Persian', 'Gallic', 'Italic and Punic', 'Other peoples'];
+  const CULTURES = ['Roman', 'Greek', 'Egyptian', 'Byzantine', 'Macedonian and Hellenistic', 'Jewish', 'Persian', 'Gallic', 'Italic and Punic', 'Gothic', 'Other peoples'];
   const SUBS = {
     Civil: ['Rulers', 'State magistrates and boards', 'Provincial government', 'Town and city government', 'Court, clerks and messengers', 'Finance and tax', 'Food supply and public works', 'Law and order', 'Rank and honours', 'Games, guilds and trades', 'Learning and the arts', 'Legal status'],
     Military: ['Commanders and officers', 'Centurions and junior officers', 'Soldiers and specialists', 'Cavalry and auxiliaries', 'Guard and city troops', 'Fleet and frontier'],

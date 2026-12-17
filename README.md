@@ -6,7 +6,7 @@ A searchable list of **over 308,000 records of real people from the Roman world*
 
 The list includes emperors, senators and generals, and also soldiers, freedmen and freedwomen, slaves, town councillors, priests, bishops and foreign kings. Many are ordinary people whose names survive only on a tombstone, an altar, a writing tablet or a maker's stamp.
 
-The project is by Mark Vickery. It began as his own list of 95 people from Roman Britain and grew to cover the whole Roman world.
+The project is Vickery. It began as his own list of 95 people from Roman Britain and grew to cover the whole Roman world.
 
 **Search it:** [winchesterrtt-sudo.github.io/Roman_Names](https://winchesterrtt-sudo.github.io/Roman_Names/)
 
@@ -101,6 +101,8 @@ Names were extracted, merged, dated and annotated from the sources below, so the
   - Inscriptions: *The Roman Inscriptions of Britain* I (R.G. Collingwood and R.P. Wright) and III (R.S.O. Tomlin, R.P. Wright and M.W.C. Hassall).
   - Vindolanda writing tablets: *Tabulae Vindolandenses* II–IV, ed. A.K. Bowman, J.D. Thomas and R.S.O. Tomlin. The print-edition material is © the Trustees of the British Museum.
   - Bath curse tablets: *Tabellae Sulis*, ed. R.S.O. Tomlin, in B.W. Cunliffe (ed.), *The Temple of Sulis Minerva at Bath* II (1988).
+- **Coins:** Online Coins of the Roman Empire (OCRE) and Coinage of the Roman Republic Online (CRRO), American Numismatic Society (https://numismatics.org/ocre/, ODbL 1.0). 
+- **Letters of Cassiodorus:** the translation by Thomas Hodgkin (1886), [Project Gutenberg](https://www.gutenberg.org/ebooks/18590).
 - **Texts:**
   - [Perseus Digital Library](https://www.perseus.tufts.edu/), via the [Scaife Viewer](https://scaife.perseus.org/) (CC BY-SA 4.0).
   - [The Latin Library](https://www.thelatinlibrary.com/), via the [CLTK mirror](https://github.com/cltk/latin_text_latin_library).

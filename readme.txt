@@ -1,5 +1,5 @@
 PEOPLE OF THE ROMAN WORLD
-The Roman Names project by Mark Vickery
+The Roman Names project Vickery
 =======================================
 
 Live page: https://www.winchesterrtt.com/roman-names
@@ -171,6 +171,9 @@ CC BY 4.0).
 - Bath: Tabellae Sulis, ed. R.S.O. Tomlin, in B.W. Cunliffe (ed.), The
   Temple of Sulis Minerva at Bath II (1988).
 
+Letters of Cassiodorus: the translation by Thomas Hodgkin (1886), from Project Gutenberg. 
+Coins: Online Coins of the Roman Empire (OCRE) and Coinage of the Roman Republic Online (CRRO), American Numismatic Society (
+https://numismatics.org/ocre/, ODbL 1.0).
 Texts: Perseus Digital Library, The Latin Library (via the CLTK mirror),
 Tesserae and First1KGreek.
 
