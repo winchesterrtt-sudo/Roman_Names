@@ -3,7 +3,7 @@
 (() => {
   const $ = id => document.getElementById(id);
   const PAGE = 100;
-  const FIELDS = ['q', 'kin', 'office', 'status', 'gender', 'ethnicity', 'source', 'from', 'to', 'period', 'culture', 'auth', 'subtype'];
+  const FIELDS = ['q', 'place', 'kin', 'office', 'status', 'gender', 'ethnicity', 'source', 'from', 'to', 'period', 'culture', 'auth', 'subtype'];
   const AUTHS = ['Civil', 'Military', 'Priesthood'];
   const CULTURES = ['Roman', 'Greek', 'Egyptian', 'Byzantine', 'Macedonian and Hellenistic', 'Jewish', 'Persian', 'Gallic', 'Italic and Punic', 'Gothic', 'Other peoples'];
   const SUBS = {
@@ -15,6 +15,14 @@
 
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const words = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').match(/[a-z0-9]+/g) || [];
+  // a reference such as "RIB 421", "HD069703" or "EDCS-07800701" becomes the mark stored in the database (build_site_db.py refkeys)
+  const REF = /(edcs|edr|edh|hd|phi|rib|isic|iaph(?:2007)?|iospe|irt|ircyr|dprr)[\s:.-]*(?:hd|edr|isic|irt|c\.)?\s*(\d[\d.]*)/g;
+  const refKey = (c, n) => ({ edh: 'hd', iaph: 'iaph2007' }[c] || c) + n.split('.').filter(Boolean).map(d => d.replace(/^0+(?=\d)/, '')).join('x');
+  function placeTerms(s) {
+    const refs = [], rest = (s || '').toLowerCase().replace(REF, (m, c, n) => { refs.push(refKey(c, n)); return ' '; });
+    const w = words(rest), long = w.filter(x => x.length > 1);
+    return [...refs, ...(long.length ? long : w).map(x => x + '*')];
+  }
   const yearIn = s => { s = (s || '').trim().toUpperCase(); const n = parseInt(s.replace(/[^0-9-]/g, ''), 10); return isNaN(n) ? null : /BC/.test(s) ? -Math.abs(n) : n; };
   const yearOut = n => n < 0 ? -n + ' BC' : 'AD ' + n;
   const list = s => String(s || '').split('; ');
@@ -39,14 +47,23 @@
     put('subtype', ($('auth').value ? SUBS[$('auth').value] : Object.values(SUBS).flat()).filter(s => t.some(x => list(x[2]).includes(s))));
   }
 
+  // the stamp in config.json changes with every new database: a page left open since before an upload must start afresh, or it mixes old and new pieces and people go missing
+  let stamp = null;
+  const dbConfig = () => fetch(new URL('db/config.json?t=' + Date.now(), location.href), { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('db/config.json not found'); return r.json(); });
+  async function outOfDate() {
+    if (!stamp || performance.now() < 10000) return false;   // just loaded
+    try { return (await dbConfig()).cacheBust !== stamp; } catch (e) { return false; }
+  }
   // the database is read in small pieces over the web (sql.js-httpvfs)
   async function sqlBackend() {
     const base = new URL('.', location.href).toString();
-    const w = await createDbWorker([{ from: 'jsonconfig', configUrl: base + 'db/config.json' }], base + 'sqlite.worker.js', base + 'sql-wasm.wasm');
+    const cfg = await dbConfig(); stamp = cfg.cacheBust;
+    const w = await createDbWorker([{ from: 'inline', config: { ...cfg, urlPrefix: base + 'db/' + cfg.urlPrefix } }], base + 'sqlite.worker.js', base + 'sql-wasm.wasm');
     return {
       search(q, from, limit) {
         const m = [], add = (col, s) => words(s).forEach(x => m.push(`${col}:${x}*`)), tag = a => m.push(a.length > 1 ? 'tags:(' + a.join(' OR ') + ')' : 'tags:' + a[0]);
         add('names', q.q); add('kin', q.kin); add('office', q.office); add('source', q.source); add('ethnicity', q.ethnicity);
+        placeTerms(q.place).forEach(x => m.push('place:' + x));
         if (q.status) m.push(`status:"${q.status.toLowerCase()}"`);
         if (q.gender) tag(['g' + q.gender[0].toLowerCase()]);
         if (q.period >= 0) tag(['p' + q.period]);
@@ -69,7 +86,7 @@
 
   async function init() {
     $('state').textContent = 'Loading...';
-    [TAGS, SOURCES] = await Promise.all(['data/office_tags.json', 'sources.json'].map(f => fetch(new URL(f, location.href)).then(r => { if (!r.ok) throw new Error(f + ' not found'); return r.json(); })));
+    [TAGS, SOURCES] = await Promise.all(['data/office_tags.json', 'sources.json'].map(f => fetch(new URL(f, location.href), { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f + ' not found'); return r.json(); })));
     backend = window.NAMES_BACKEND ? await window.NAMES_BACKEND(TAGS) : await sqlBackend();
     const p = new URLSearchParams(location.search);
     FIELDS.forEach(f => { if (p.get(f) && $(f).tagName === 'INPUT' || ['status', 'gender'].includes(f)) $(f).value = p.get(f) || ''; });
@@ -83,8 +100,14 @@
     const me = ++busy, v = id => $(id).value.trim();
     if (!more) { offset = 0; $('rows').innerHTML = ''; }
     const chosen = ['culture', 'auth', 'subtype'].some(v);
-    const q = { q: v('q'), kin: v('kin'), office: v('office'), source: v('source'), ethnicity: v('ethnicity'), status: v('status'), gender: v('gender'), from: yearIn(v('from')), to: yearIn(v('to')), period: TAGS.periods.indexOf(v('period')), tags: chosen ? tagsFor(['period', 'culture', 'auth', 'subtype']) : null };
+    const q = { q: v('q'), place: v('place'), kin: v('kin'), office: v('office'), source: v('source'), ethnicity: v('ethnicity'), status: v('status'), gender: v('gender'), from: yearIn(v('from')), to: yearIn(v('to')), period: TAGS.periods.indexOf(v('period')), tags: chosen ? tagsFor(['period', 'culture', 'auth', 'subtype']) : null };
     $('state').textContent = 'Searching...'; $('more').hidden = true;
+    if (await outOfDate()) {                             // the search is in the address, so it runs again on the new version
+      const p = new URLSearchParams(); FIELDS.forEach(f => { if (v(f)) p.set(f, v(f)); });
+      try { history.replaceState(null, '', p.toString() ? '?' + p : location.pathname); } catch (e) {}
+      location.reload(); return;
+    }
+    if (me !== busy) return;
     let rows;
     try { rows = await backend.search(q, offset, PAGE + 1); }
     catch (e) { if (me === busy) $('state').textContent = 'Search error: ' + e.message; return; }
@@ -151,7 +174,7 @@
     const life = join({ 'Born: ': r.birth, 'Died: ': r.death, 'Reign: ': r.reign, 'Consul: ': r.consulships, 'Dictator: ': r.dictatorships, 'Occupation: ': r.occupation });
     const off = String(r.off || '').split(' ').filter(Boolean).map(i => TAGS.tags[+i]).sort((a, b) => a[4] - b[4]);
     const dates = r.sy == null && r.ey == null ? 'no dates' : r.sy == null ? 'to ' + yearOut(r.ey) : r.ey == null ? 'from ' + yearOut(r.sy) : r.sy === r.ey ? yearOut(r.sy) : yearOut(r.sy) + ' &ndash; ' + yearOut(r.ey);
-    return `<tr class="hit" tabindex="0"><td><b>${esc(name)}</b><div class="sub">${[r.ethnicity, r.gender].filter(Boolean).map(esc).join(' &middot; ')}</div></td>
+    return `<tr class="hit" tabindex="0"><td><b>${esc(name)}</b><div class="sub">${[r.ethnicity, r.gender].filter(Boolean).map(esc).join(' &middot; ')}</div>${r.place ? `<div class="sub">${esc(r.place)}</div>` : ''}</td>
 <td class="cls">${esc(r.status)}</td><td>${esc(r.rank)}</td><td class="sen">${r.sen == null ? '' : r.sen}</td><td class="yr">${dates}<div class="sub">${esc(r.basis)}</div></td><td class="src">${esc(r.source)}</td></tr>
 <tr class="det" hidden><td colspan="6">${jobHtml(off, r)}${familyHtml(r)}${r.status ? `<p class="only-phone"><b>Class:</b> ${esc(r.status)}</p>` : ''}${note ? `<p>${esc(note)}</p>` : ''}${family ? `<p>${esc(family)}</p>` : ''}${life ? `<p>${esc(life)}</p>` : ''}${off.length ? `<p><b>${off.length > 1 ? 'Offices' : 'Office'}:</b></p><ul>${off.map(t => `<li>${esc(t[0])}: <span class="sub">${esc([t[1], t[2], t[3]].filter(Boolean).join(', '))}, seniority ${t[4]}</span></li>`).join('')}</ul>` : ''}${refs ? `<p class="sub">References: ${esc(refs)}</p>` : ''}<p class="lnk">${links(r)}</p>${r.last_updated ? `<p class="sub">Last updated: ${esc(r.last_updated)}</p>` : ''}</td></tr>`;
   }
