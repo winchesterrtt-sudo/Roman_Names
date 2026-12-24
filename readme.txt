@@ -155,10 +155,16 @@ Inscription data:
   (CC BY 2.0 UK), https://iospe.kcl.ac.uk.
 - Inscriptions of Roman Tripolitania 2021 (IRT2021), King's College London
   (CC BY-NC-SA 4.0), https://irt2021.inslib.kcl.ac.uk.
+- MAMA XI, Monumenta Asiae Minoris Antiqua XI, by P. Thonemann and others
+  (CC BY-NC-SA 3.0), https://mama.csad.ox.ac.uk/.
+- Cretan Institutional Inscriptions, by I. Vagionakis (CC BY-NC-SA 4.0),
+  https://github.com/IreneVagionakis/CretanInscriptions.
+- Hispania Epigraphica 2012 to 2019, Universidad Complutense de Madrid
+  (facts only).
 - Inscriptions of Israel/Palestine (IIP), Brown University
   (CC BY-NC 4.0), https://library.brown.edu/iip.
   Only names, offices, find-places, dates and record numbers were used
-  from these five.
+  from these eight.
 
 Inscriptions of Britain, and the Vindolanda and Bath tablets: Roman
 Inscriptions of Britain (RIB Online, romaninscriptionsofbritain.org,

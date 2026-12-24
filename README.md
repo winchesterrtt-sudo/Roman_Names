@@ -95,8 +95,11 @@ Names were extracted, merged, dated and annotated from the sources below, so the
   - [Inscriptions of Aphrodisias 2007 (IAph2007), by J. Reynolds, C. Roueche and G. Bodard](https://insaph.kcl.ac.uk/iaph2007) (CC BY 2.5).
   - [IOSPE, Inscriptions of the Northern Black Sea, King's College London](https://iospe.kcl.ac.uk) (CC BY 2.0 UK).
   - [Inscriptions of Roman Tripolitania 2021 (IRT2021), King's College London](https://irt2021.inslib.kcl.ac.uk) (CC BY-NC-SA 4.0).
+  - [MAMA XI, Monumenta Asiae Minoris Antiqua XI, by P. Thonemann and others](https://mama.csad.ox.ac.uk) (CC BY-NC-SA 3.0).
+  - [Cretan Institutional Inscriptions, by I. Vagionakis](https://github.com/IreneVagionakis/CretanInscriptions) (CC BY-NC-SA 4.0).
+  - Hispania Epigraphica 2012 to 2019, Universidad Complutense de Madrid (facts only).
   - [Inscriptions of Israel/Palestine (IIP), Brown University](https://library.brown.edu/iip) (CC BY-NC 4.0).
-  - Only names, offices, find-places, dates and record numbers were used from these five.
+  - Only names, offices, find-places, dates and record numbers were used from these eight.
 - **Inscriptions of Britain, and the Vindolanda and Bath tablets:** [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (RIB Online, by Scott Vanderbilt with Alex Mullen and others; CC BY 4.0).
   - Inscriptions: *The Roman Inscriptions of Britain* I (R.G. Collingwood and R.P. Wright) and III (R.S.O. Tomlin, R.P. Wright and M.W.C. Hassall).
   - Vindolanda writing tablets: *Tabulae Vindolandenses* II–IV, ed. A.K. Bowman, J.D. Thomas and R.S.O. Tomlin. The print-edition material is © the Trustees of the British Museum.

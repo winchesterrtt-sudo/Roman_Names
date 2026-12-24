@@ -124,7 +124,7 @@
     const a = [], refs = (r.notes || '').split('Refs: ')[1] || '';
     for (const m of refs.matchAll(/EDH (HD\d+)/g)) a.push([m[1], 'https://edh.ub.uni-heidelberg.de/edh/inschrift/' + m[1]]);
     for (const m of refs.matchAll(/EDCS (\d+)/g)) a.push(['EDCS-' + m[1], 'https://db.edcs.eu/epigr/epi_url.php?s_sprache=en&p_edcs_id=EDCS-' + m[1]]);
-    list(r.source).forEach(s => { if (SOURCES[s]) a.push([s, SOURCES[s]]); });
+    list(r.source).forEach(s => { const u = SOURCES[s] || SOURCES[s.replace(/( \d{4}-\d{4})?, (no\. |IC |SEG ).*$/, '')]; if (u) a.push([s, u]); });
     return a.slice(0, 30).map(([s, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s)}</a>`).join(' &middot; ');
   }
   // the most senior job: titles and family ties count only when there is nothing else
