@@ -1,5 +1,5 @@
 PEOPLE OF THE ROMAN WORLD
-The Roman Names project Vickery
+The Roman Names project
 =======================================
 
 Live page: https://www.winchesterrtt.com/roman-names
@@ -12,7 +12,7 @@ Winchester Rogue Traders: https://www.winchesterrtt.com/
 
 What the project is
 -------------------
-People of the Roman World is a searchable list of over 309,000 records of
+People of the Roman World is a searchable list of over 308,000 records of
 real people from the Roman world and its neighbours. It runs from the legendary kings of
 Rome, through the Republic and the Empire, to the end of the Western Empire
 and the age of Justinian.
